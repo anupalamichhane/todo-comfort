@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comfort To-Do List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <h1 class="title">to-do list ☐</h1>
+        </div>
+
+        <div class="date-card">
+            <p class="day" id="currentDay">Saturday</p>
+            <p class="date" id="currentDate">02 Aug</p>
+        </div>
+
+        <div class="progress-section">
+            <h3 class="progress-title">Progress:</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+            </div>
+            <p class="progress-text" id="progressText">0 / 0 tasks done</p>
+        </div>
+
+        <div class="input-section">
+            <input type="text" class="task-input" id="taskInput" placeholder="Input your task!">
+            <button class="add-btn" onclick="addTask()">Add Task</button>
+        </div>
+
+        <h3 class="tasks-title">My Tasks:</h3>
+        <div id="tasksList"></div>
+
+        <div class="stats">
+            <div class="stats-emoji" id="statsEmoji">✨</div>
+            <div class="stats-text" id="statsText">Ready to be productive today?</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
